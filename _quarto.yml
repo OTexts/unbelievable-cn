@@ -17,8 +17,8 @@ book:
   open-graph: true
   twitter-card: true
   chapters:
-    - href: "index.qmd"
-      text: "Preface"
+    - index.qmd
+    - preface.qmd
     - part: "**Falsifiable Faith**"
       chapters:
         - "ch1.qmd"
@@ -50,7 +50,6 @@ book:
         - "ch23.qmd"
     - bibliography.qmd
     - buybook.qmd
-  cover-image: figures/unbelievable.png
   sidebar:
     id: book
     style: docked
