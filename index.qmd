@@ -1,17 +1,17 @@
-# Home {-}
+# 首页 {-}
 
 :::: {.otexts-cover image="figures/unbelievablecover.jpg" alt="Front cover of Unbelievable, by Rob J Hyndman"}
-[A memoir · Free to read online]{.eyebrow}
+[回忆录 · 在线免费阅读]{.eyebrow}
 
-**A journey from faith via evidence. Why a university professor gave up religion and became an unbeliever.**
+**从信仰出发，经由证据的旅程。一个大学教授为何放弃宗教信仰、成为不信者。**
 
-Rob J Hyndman was a Christadelphian writer and Bible teacher for nearly 30 years. He gave up Christianity when he no longer thought there was sufficient evidence to support belief in the Bible.
+在将近三十年的时间里，Rob J Hyndman 在基督弟兄会写作、教授圣经。当他觉得证据不足以支撑他对《圣经》的信仰时，他放弃了基督宗教信仰。
 
-In this memoir, he reflects on how he was fooled, why he changed his mind, and how faith and evidence interact.
+在这部回忆录中，他反思了自己是如何受骗，又为何改变了想法，以及信仰和证据如何相互影响。
 
-[Start reading](preface.qmd){.btn .btn-primary}
-[Buy a print copy](https://www.amazon.com/dp/1517363195?tag=otexts-20){.btn .btn-outline-primary}
-[Buy an e-copy](https://books.google.com/books?id=MrqMCgAAQBAJ){.btn .btn-outline-primary}
-[Listen to an AI-generated audiobook](https://otexts.com/unbelievable/unbelievable.mp3){.btn .btn-outline-primary}
-[Listen to a podcast](https://podcasters.spotify.com/pod/show/lifeafterleavingpodcasy/episodes/Ep--4-Fellowship-with-Rob-e2pjnfl/a-abivob1){.btn .btn-outline-primary}
+[开始阅读](preface.qmd){.btn .btn-primary}
+[购买印刷版](https://www.amazon.com/dp/1517363195?tag=otexts-20){.btn .btn-outline-primary}
+[购买电子书](https://books.google.com/books?id=MrqMCgAAQBAJ){.btn .btn-outline-primary}
+[收听AI 生成的有声读物](https://otexts.com/unbelievable/unbelievable.mp3){.btn .btn-outline-primary}
+[收听播客](https://podcasters.spotify.com/pod/show/lifeafterleavingpodcasy/episodes/Ep--4-Fellowship-with-Rob-e2pjnfl/a-abivob1){.btn .btn-outline-primary}
 ::::

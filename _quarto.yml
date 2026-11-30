@@ -66,3 +66,4 @@ format:
     theme:
       light: [unbelievable.scss]
     bread-crumbs: false
+    toc-title: "目录"
