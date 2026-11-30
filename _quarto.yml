@@ -1,0 +1,69 @@
+project:
+  type: book
+  resources:
+    - /.htaccess
+
+book:
+  title: "Unbelievable"
+  date: 2015-08-23
+  date-format: "YYYY"
+  author:
+    name: "Rob J Hyndman"
+    url: "https://robjhyndman.com"
+  site-url: "https://OTexts.com/unbelievable-cn"
+  description: "A personal memoir by Rob J Hyndman of his journey from Christian writer and Bible teacher to unbeliever: how he was fooled, and why he changed his mind."
+  image: figures/unbelievable.png
+  favicon: favicon.ico
+  open-graph: true
+  twitter-card: true
+  chapters:
+    - href: "index.qmd"
+      text: "Preface"
+    - part: "**Falsifiable Faith**"
+      chapters:
+        - "ch1.qmd"
+        - "ch2.qmd"
+        - "ch3.qmd"
+        - "ch4.qmd"
+    - part: "**Exploring the evidence**"
+      chapters:
+        - "ch5.qmd"
+        - "ch6.qmd"
+        - "ch7.qmd"
+        - "ch8.qmd"
+        - "ch9.qmd"
+        - "ch10.qmd"
+        - "ch11.qmd"
+        - "ch12.qmd"
+        - "ch13.qmd"
+        - "ch14.qmd"
+        - "ch15.qmd"
+    - part: "**Responses and reflections**"
+      chapters:
+        - "ch16.qmd"
+        - "ch17.qmd"
+        - "ch18.qmd"
+        - "ch19.qmd"
+        - "ch20.qmd"
+        - "ch21.qmd"
+        - "ch22.qmd"
+        - "ch23.qmd"
+    - bibliography.qmd
+    - buybook.qmd
+  cover-image: figures/unbelievable.png
+  sidebar:
+    id: book
+    style: docked
+    footer: |
+      &copy; 2015 [OTexts](https://OTexts.com)&trade;\
+      Built with [Quarto](https://quarto.org)
+
+number-depth: 1
+
+title-block-banner: false
+
+format:
+  otexts-html:
+    theme:
+      light: [unbelievable.scss]
+    bread-crumbs: false

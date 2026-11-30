@@ -1,0 +1,62 @@
+// Unbelievable's colours, layered after the otexts format's otexts.scss.
+// They match the old robjhyndman.com/unbelievable site: a slate sidebar
+// with gold hover and orange current chapter.
+
+/*-- scss:defaults --*/
+$theme-main: #536878;
+$body-color: #3c3c3c;
+$headings-color: lighten($theme-main, 10%);
+$link-color: lighten($theme-main, 15%);
+$link-hover-color: #085ad4;
+$sidebar-hover-color: #f3cb5d;
+$sidebar-active-color: #f7ba2b;
+// Blockquotes, the current-section pill and the previous/next boxes
+$theme-tint: mix($theme-main, white, 20%);
+$theme-header-bg: mix($theme-main, white, 30%);
+$code-block-bg: #eeeeee;
+$grid-sidebar-width: 300px;
+
+/*-- scss:rules --*/
+// White book title and chapter numbers on the slate sidebar
+.sidebar-title a,
+.sidebar-item .chapter-number {
+  color: #fff;
+}
+
+.sidebar-navigation a:hover,
+.sidebar-navigation a:hover .chapter-number {
+  color: $sidebar-hover-color;
+}
+
+// Current chapter in bold, its number included
+.sidebar-navigation .sidebar-link.active,
+.sidebar-navigation .sidebar-link.active .chapter-number {
+  color: $sidebar-active-color;
+  font-weight: bold;
+}
+
+// Blockquotes as on the old site: a wide pale-slate bar, square corners and
+// a large opening quote mark. Opaque mixes, not rgba, so a nested blockquote
+// doesn't stack a darker tint. The format's blockquote rules use !important
+blockquote {
+  color: $body-color !important;
+  background: $theme-tint !important;
+  border-left: 10px solid mix($theme-main, white, 60%) !important;
+  border-radius: 0;
+  margin: 1.5em 10px;
+  padding: 0.5em 10px;
+}
+
+// The opening quote mark starts the first paragraph, so it sits on its line
+blockquote > p:first-child::before {
+  color: mix($theme-main, white, 60%);
+  content: "\201C";
+  font-size: 4em;
+  line-height: 0.1em;
+  margin-right: 0.25em;
+  vertical-align: -0.4em;
+}
+
+blockquote > :last-child {
+  margin-bottom: 0;
+}
