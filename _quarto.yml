@@ -3,15 +3,17 @@ project:
   resources:
     - /.htaccess
 
+lang: zh
+
 book:
-  title: "Unbelievable"
+  title: "难以置信"
   date: 2015-08-23
   date-format: "YYYY"
   author:
     name: "Rob J Hyndman"
     url: "https://robjhyndman.com"
   site-url: "https://OTexts.com/unbelievable-cn"
-  description: "A personal memoir by Rob J Hyndman of his journey from Christian writer and Bible teacher to unbeliever: how he was fooled, and why he changed his mind."
+  description: "Rob J Hyndman 的一部个人回忆录。记述了他从一名基督教作家和圣经教师到不信者的历程：他如何受骗，又为何改变想法。"
   image: figures/unbelievable.png
   favicon: favicon.ico
   open-graph: true
@@ -19,13 +21,13 @@ book:
   chapters:
     - index.qmd
     - preface.qmd
-    - part: "**Falsifiable Faith**"
+    - part: "**可证伪的信仰**"
       chapters:
         - "ch1.qmd"
         - "ch2.qmd"
         - "ch3.qmd"
         - "ch4.qmd"
-    - part: "**Exploring the evidence**"
+    - part: "**探寻证据**"
       chapters:
         - "ch5.qmd"
         - "ch6.qmd"
@@ -38,7 +40,7 @@ book:
         - "ch13.qmd"
         - "ch14.qmd"
         - "ch15.qmd"
-    - part: "**Responses and reflections**"
+    - part: "**回应与反思**"
       chapters:
         - "ch16.qmd"
         - "ch17.qmd"
@@ -67,3 +69,4 @@ format:
       light: [unbelievable.scss]
     bread-crumbs: false
     toc-title: "目录"
+    mainfont: "Source Han Sans SC, Noto Sans SC, sans-serif"

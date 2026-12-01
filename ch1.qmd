@@ -1,86 +1,98 @@
 ---
-title: No reason to believe
+title: 没有理由相信
 ---
 
 ![](figures/vaticanglobe.jpg)
 
-Two years after I started my blog, I bumped into an old friend at church one Sunday. I hadn’t seen her for a couple of years and I asked after her family. She told me that Josh, her oldest son, had left the Christadelphian community and that he no longer believed in God. I decided to write to him to ask what had happened. After some correspondence, Josh read my blog, and responded with the following email (slightly edited):
+开始写博客两年后的一个周日，我在教堂偶遇了一个老朋友。我有些年没有见过她了。我问起她家人的近况，她告诉我她的大儿子 Josh 离开了基督弟兄会，也不再信仰上帝。我决定写信问问他发生了什么。通信来往一段时间后，Josh 读了我的博客，并回复了下面这封邮件（略有删改）：
 
-> _You have meditated on “the problem of evil/suffering”, and conclude that good and evil must happen fairly randomly. (Consistent with God’s non-existence.)_
+> _你曾思索过“恶与苦难的问题”，并得出结论：善与恶必然是相当随机地发生的。（这与上帝是不存在的相符。）_
 >
-> _You have meditated on the authorship of Matthew and seen that it’s clearly at least “fictionalized”, if not totally a literary creation; and also, that Jesus said possibly nothing at all about a ‘church.’ (Consistent with human vs divine ‘inspiration’)_
+> _你曾思索过《马太福音》的作者问题，也看出它至少经过了虚构加工，甚至可能完全是文学创作。而且，耶稣可能根本没说过任何关于“教会”的话。（这与“人的默示”一致，而非“神的默示”。）_ 
 >
-> _You have pondered Inspiration, and are aware that most of the books show signs of ongoing editing and much human vs divine content. (ditto)_
+> _你仔细考虑过“默视”，并且明白大部分书卷都带有持续编辑的痕迹，其中人的内容与神的内容形成大量对比。（同上）_
 >
-> _You showed that even in a bible-based, “orthodox” community, the culture is not aligned with the text. (ditto)_
+> _你表明过，即使在一个以圣经为基础的、“正统的”群体里，文化也与圣经文本有出入。(同上)_
 >
-> _Going back a bit further: I’d already read that you’re aware that Evolution is pretty much “a fact”, and therefore we must figure out radically new ways to understand Gen 1-2 and the flood, as well as the implications for Adam perhaps being more literary than real._
+> _再往前追溯一点：我此前已经读到过，你清楚进化论基本上已是“事实”，因此我们必须想出全新的方法来理解创 1—2 章和大洪水，以及“亚当可能更像文学形象而非真实人物”这一说法的含义。_
 >
-> _And so on._
+> _如此等等。_
 >
-> _So my question is — it seems like for every point you’ve addressed, the hypothesis that_
+> _所以我的问题是——对你讨论过的所有观点，下面这个假设，似乎至少和其他备选解释一样有解释效力，甚至更强：_
 >
->> “Like all other religions, Christianity is a man-made invention”
+>> “和其他所有宗教一样，基督教是一个人造的产物。”
 >
-> _has as much or more explanatory power than the alternatives. And clearly, that’s the conclusion that I’ve reached. But since you are educated, honest, and aware of all the sorts of things that became show-stoppers for me, I would LOVE to know which things stop you from slicing God out of the picture with Occam’s Razor._
+> _而且很明显，这也是我得出的结论。尽管如此，既然你受过良好教育、为人诚实，并且了解各种此类让我止步的关键问题，我非常想知道：是什么让你没有用奥卡姆剃刀把上帝从考虑范围中剔除出去。_
 >
-> _As a skeptical but open-minded person, what should I look at? What should I investigate? What makes you believe (and preach!) in spite of the evidence?_
+> _作为一个持怀疑态度但思想开明的人，我应该看些什么？我应该调查什么？是什么让你在证据面前仍然相信？而且还布道！_
 >
-> _Again, not looking for a debate, though happy to discuss as much or little as you’d like. If you can just toss me some links or bullet points I will happily digest._
+> _重申一下，我不是来辩论的。不过无论你想讨论多少，我都愿意。你只要发给我几个链接或几条要点，我会很乐意慢慢看。_
 >
-> _Also, feel ENTIRELY free to do no such thing. I am just curious, and always trying to undermine my own confirmation bias._
+> _另外，你也完全不必这么做。我只是好奇，也一直在设法削弱自己的确认偏误。_
 
-## PREACH
+## PREACH[^t1]
 
-I sat down to write to Josh, and I went to my stock list of “reasons to believe”:
+我坐下来给 Josh 写信，翻出了我那份“相信的理由”的清单：
 
-  * Prophecy
-  * Resurrection (of Jesus)
-  * Environment (i.e., Creation)
-  * Archaeology
-  * Consistency (of the biblical record)
-  * Health Laws
+  * 预言
+  * （耶稣的）复活
+  * 环境（即创造）
+  * 考古学
+  * （圣经记载的）一致性
+  * 健康律法
 
-These formed the basis of the chapter “Reasons to believe” in _The Way of Life_ and were also part of the many courses I ran, with names such as “Bible Discovery Course”, “Learn to Read the Bible Effectively” and “Getting to Know the Bible Better”. They were the reasons I fell back on when the doubts crowded in (as they often did), and they were the reasons I gave others as evidence for why they should also believe. They are easy to remember as the first letters spell the word PREACH.
 
-Over time, each of those “reasons” had become less and less helpful as I had come to realise that they were not the strong evidence I once thought they provided. By the time I wrote to Josh, I had already given up on using the Environment, Archaeology, Consistency and Health Laws as reasons to believe. There were simply too many holes, contradictions and logical flaws to use them as evidence. At this stage I was still holding on to the first two reasons, Prophecy and Resurrection, but even there I was having doubts. I tried to construct an email using these reasons, but I kept deleting what I had written knowing that I was writing to convince myself rather than Josh.
+这份清单构成了《人生之道》中“相信的理由”一章的基础，也是我开办的许多课程的一部分，课程名称包括“圣经探索课”、“学习有效地阅读圣经”和“更深入地认识圣经”。当我的疑虑爬上心头时（它们经常如此），我会退而依靠这些理由；我也把这些理由讲给过别人，作为他们同样应该相信的证据。它们很好记，因为首字母拼成了 PREACH 这个单词[^t2]。
 
-## A reluctant unbeliever
+随着时间的推移，我逐渐意识到，这些“理由”并不像我以前以为的那样能提供有力证据，每一条都越来越不管用。到我给 Josh 写信时，我已经不再把环境、考古学、一致性和健康律法当作相信的理由了。它们漏洞、矛盾和逻辑瑕疵太多，根本没法用作证据。在这个阶段，预言和复活这前两个理由，我仍然抓住不放。但即便是这样，我也仍有疑虑。我试图用这些理由写一封邮件，却不停地删掉自己写下的内容。我知道，我写这封信是想说服自己，而不是 Josh。
 
-The more I wrote, the more I deleted, trying to find words that seemed assured and logical, but failing. All the words I came up with seemed so inadequate. Why _did_ I still believe in the Bible? Did I have any good reasons left? The more I thought about it, the more my faith dissipated.
 
-Here are a few paragraphs from what I finally managed to write to him.
+## 不情愿的不信者
 
-> _I think we’ve wandered down many of the same thought roads, although we have ended up at different places (for now). Perhaps it would help if I explain something about my journey over the last couple of years._
+我越写越删，想找到有把握、合乎逻辑的措辞，却找不到。我能想到的词都显得那么苍白无力。我*到底*为什么还相信圣经？我还剩下什么好理由吗？我越想，信仰就流失得越多。
+
+
+下面是我好不容易写给他的信里的几段。
+
+> _我觉得我们都曾沿着相似的思路走过，尽管（目前）到了不同的地方。也许我解释一下自己过去几年的心路历程，会有所帮助。_
 >
-> _I came to the view that evolution was probably correct more than five years ago. That didn’t bother me much, as I accepted the view that Genesis 1 was simply a creation drama, presenting God as creator, and was not meant to be taken literally._
+> _五年多以前，我已倾向于认为进化论大致正确。这并不太让我困扰，因为我接受这样一种看法：《创世记》第一章只是一个创世戏剧，把上帝呈现为创造者，本意并不是让人按字面理解。_
 >
-> _In the last couple of years I’ve become much more conscious of how weird our community is, and how many established practices have no biblical basis. That led me to start thinking about what was biblical, and what would a biblical church look like. In the process, I started to think about inspiration, because it wasn’t clear that there was a biblical mandate for a church at all._
+> _最近两三年，我越来越清楚地意识到，我们的群体有多么古怪，许多既有做法都没有圣经依据。这让我开始思考什么是合乎圣经的，以及一个合乎圣经的教会会是什么样子。在这个过程中，我开始思考“默示”，因为根本不清楚圣经是否对教会有明确吩咐。_
 >
-> _That led me to thinking seriously about inspiration in other areas. At first, very tentatively because I was frankly scared about where it would lead. I looked at textual criticism, contradictions that could not easily be reconciled (although I’m rather expert at resolving such things!), cultural practices that we now consider highly objectionable (e.g., the rape laws, genocide, restrictions on women, etc.), mis-use of scripture by Matthew and others, etc._
+> _这让我开始认真思考其他领域的“默示”问题。起初只是非常试探性地思考，因为坦白说，我害怕它会把我引向哪里。我考察了文本批评、难以调和的矛盾（尽管我相当擅长解决这类问题！）、如今我们认为极不可取的文化习俗（比如强奸相关律法、种族灭绝、对女性的限制等），以及马太等人对圣经的误用，等等。_
 >
-> _I’ve worked very slowly through all this, but have fairly recently come to the view that the Bible is a very human book, both in content, authorship, canon, and subsequent evolution. Now I’m not sure what to do with it._
+> _我已经慢慢地把这些都梳理了一遍，但最近已经比较确定地认为，圣经在内容、作者、正典以及后来的演变上，都是一本非常“人”的书。现在我不知道拿它怎么办。_
 >
-> _You ask why I haven’t sliced God out of the picture. Perhaps I’m not there yet. I don’t know._
+> _你问我为什么还没有把上帝剔除出去。也许我还没到那一步。我不知道。_
 >
-> _So where am I now? Mostly confused. I’ve thrown out a lot of theological and cultural baggage and I’m looking at what’s left and wondering if it can be put together in any kind of coherent manner that still involves God and the Bible. I really don’t know the answer to that._
+> _那么我现在到哪一步了？基本上到了困惑那一步。我扔掉了很多神学和文化包袱，现在看着剩下的东西，琢磨能不能把它们以某种连贯的方式重新拼起来，而且仍然包含上帝和圣经。对此我真的没有答案。_
 
-Having sent the email, I kept going over and over in my mind whether I had any good reasons to believe. I lay awake at night wondering about it, praying about it. I read over what I had previously written on reasons to believe. I read what other people had written on it and the reasons they gave to believe. Nothing was convincing. The gaping holes appeared larger than they ever had before.
+发出邮件后，我在脑海中一遍又一遍地回想：我到底还有没有理由相信。夜里我躺着睡不着，反复琢磨，也为此祈祷。我重读了自己以前写下的相信的理由，也读了别人在这个问题上的论述和他们给出的相信的理由。没有一样有说服力。那些巨大的漏洞显得比以往任何时候都更大。
 
-Within a week, I realised with a shock that I no longer had a reason to believe. I was a very reluctant unbeliever.
+不到一周，我就震惊地意识到，自己已经没有理由相信了。我是个极不情愿的不信者。
 
-## What now?
+## 现在怎么办?
 
-My first response was to cancel all speaking and other responsibilities at my own ecclesia[^1], to give me time to think. Did I really want to give up on religion altogether, something I had been involved with for my whole life? Perhaps this was just a phase that would pass. Maybe I should just take a back seat for a while and see what happened.
 
-It would have been easier if I had not been so involved, but I was speaking regularly at church events, often more than once per week. I was travelling to other parts of Australia, and occasionally overseas to speak at church conferences. I had written several books that were widely used within the Christadelphian community. To suddenly take a back seat without explanation was not so easy.
+我的第一反应是取消自己教会[^1]的一切讲道和其他职责，好给自己时间思考。我真的想完全放弃宗教吗？这可是我一辈子都在参与的事。也许这只是一个阶段，总会过去。也许我该暂时退居幕后，看看会发生什么。
 
-Also, I still had three major interstate events that I had agreed to speak at, and I felt obliged to do them. After the second of them, I could not go on. I felt such a fraud and the hypocrisy was eating me up. Those who knew me well could see that something was seriously wrong.
+如果我当初没有参与得这么深，本来会容易一些；但我经常在教会活动中讲道，常常每周不止一次。为了在教会集会上讲道，我会前往澳大利亚的其他地方，偶尔还会前往海外。我写过几本书，在基督弟兄会群体内被广泛使用。突然不作任何解释就退居幕后，并不那么容易。
 
-Each night I would go to bed and just lie there, wide awake, and feeling so alone. Alone because I could no longer talk to the god I once believed in, and alone because I no longer felt part of the faith community that I still belonged to and around which my life had been centred. Although I was no longer speaking and teaching at church events, I kept up the pretence of attending on Sundays, not ready to give it all away, but not prepared to admit to my friends and family that I no longer believed.
+而且，我还答应了三场大型跨州活动去讲道，觉得自己有责任把它们完成。第二场之后，我撑不下去了。我觉得自己是个十足的骗子。虚伪感快把我吞噬了。熟悉我的人都能看出，出了严重的问题。
 
-Eventually my wife and I agreed that it would be better if I “came out” of the closet and told everyone. But I was worried about the effect on my family — most of whom were active participants in the Christadelphian community. So first I told my children where I was at, amidst many tears from all of us, and gave them plenty of time to adjust. After a month or two, they said they were tired of keeping my “secret” and wanted me to go public. I then travelled to see my parents and my wife’s parents, told a few close friends, gave them all a week or two to get used to the idea and ask any questions they wanted to, and finally resigned.
 
-Thirty years of faith had come to an end.
+每晚我上床后，就只是躺在那儿，毫无睡意，感到无比孤单。孤单，是因为我不能再与曾经信奉的上帝交谈；也是因为我不再觉得自己属于那个我仍然身在其中、且曾以之为生活中心的信仰团体。尽管我不再在教会活动中讲道、教导，我仍然周日照常出席，维持着正常的假象。我还没准备好放弃这一切，也没准备好向朋友和家人坦白。
 
-[^1]: The Christadelphian word for a local congregation.
+
+最终，我和妻子一致认为，我最好“出柜”，告诉所有人。但我担心这会影响我的家庭，因为我的家人大多都是基督弟兄会的活跃成员。于是我先告诉孩子们我当时的处境，我们大家都泪流满面；我也给了他们充足的时间去适应。一两个月后，他们说，替我保守这个“秘密”已经累了，希望我公开自己的立场。随后我专程去探望了我的父母和岳父母，也告诉了几位亲近的朋友，给了他们一两周时间适应，并让他们问任何想问的问题。最后，我正式辞去会籍。
+
+三十年的信仰到此结束。
+
+
+[^t1]: 译注：PREACH 英文意为“布道”，此处兼作六个理由首字母的缩写。
+[^t2]: 译注：对应的英文是 Prophecy、Resurrection、Environment、Archaeology、Consistency、Health Laws。
+[^1]: 基督弟兄会用来指地方教会的词。\
+    译注：原文此处用“ecclesia"，中文译为“（地方）教会”。原注所辨的英文用词特点在译文中难以保留。
+
+
