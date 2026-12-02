@@ -17,6 +17,20 @@ $code-block-bg: #eeeeee;
 $grid-sidebar-width: 300px;
 
 /*-- scss:rules --*/
+// Chapter headings as "第 1 章" rather than the format's "Chapter 1", as in
+// fpp3-cn
+.chapter-number::before {
+  content: "第 ";
+}
+
+.chapter-number::after {
+  content: " 章";
+}
+
+.sidebar .chapter-number::after {
+  content: none !important;
+}
+
 // White book title and chapter numbers on the slate sidebar
 .sidebar-title a,
 .sidebar-item .chapter-number {
