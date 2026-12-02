@@ -4,7 +4,7 @@ toc: false
 
 # 首页 {-}
 
-:::: {.otexts-cover image="figures/unbelievablecover.jpg" alt="Front cover of Unbelievable, by Rob J Hyndman"}
+:::: {.otexts-cover image="figures/unbelievablecover.jpg" alt="《难以置信》的封面。Rob J Hyndman 著。"}
 [回忆录 · 在线免费阅读]{.eyebrow}
 
 **从信仰出发，经由证据的旅程。一个大学教授为何放弃宗教信仰、成为不信者。**
@@ -15,8 +15,8 @@ toc: false
 在这部回忆录中，他反思了自己是如何受骗，又为何改变了想法，以及信仰和证据如何相互影响。
 
 [开始阅读](preface.qmd){.btn .btn-primary}
-[购买印刷版](https://www.amazon.com/dp/1517363195?tag=otexts-20){.btn .btn-outline-primary}
-[购买电子书](https://books.google.com/books?id=MrqMCgAAQBAJ){.btn .btn-outline-primary}
-[收听AI 生成的有声读物](https://otexts.com/unbelievable/unbelievable.mp3){.btn .btn-outline-primary}
-[收听播客](https://podcasters.spotify.com/pod/show/lifeafterleavingpodcasy/episodes/Ep--4-Fellowship-with-Rob-e2pjnfl/a-abivob1){.btn .btn-outline-primary}
+[购买印刷版（英文）](https://www.amazon.com/dp/1517363195?tag=otexts-20){.btn .btn-outline-primary}
+[购买电子书（英文）](https://books.google.com/books?id=MrqMCgAAQBAJ){.btn .btn-outline-primary}
+[收听 AI 生成的有声读物（英文）](https://otexts.com/unbelievable/unbelievable.mp3){.btn .btn-outline-primary}
+[收听播客（英文）](https://podcasters.spotify.com/pod/show/lifeafterleavingpodcasy/episodes/Ep--4-Fellowship-with-Rob-e2pjnfl/a-abivob1){.btn .btn-outline-primary}
 ::::

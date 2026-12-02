@@ -2,7 +2,7 @@
 image: figures/treeandsky.resized.jpg
 ---
 
-# Bibliography {.unnumbered}
+# 参考文献 {.unnumbered}
 
 Angelakis, A. N. and S. V. Spyridakis (1996).
 'The status of water resources in Minoan times: A preliminary study'.
@@ -190,9 +190,9 @@ Sheffield, England: Sheffield Academic Press, pp.255--276.
 Wenham, J. (2005).
 *Easter enigma: Are the resurrection accounts in conflict?* Eugene, OR, USA: Wipf & Stock Pub.
 
-## Suggested reading
+## 推荐阅读
 
-**The following books are those that I found useful in my exploration of a worldview without God.**
+**以下是我在探索一种没有上帝的世界观时觉得有用的一些书。**
 
 [Bartholomew, D. J. (2008). *God, chance and purpose: Can God have it both ways?* Cambridge, England: Cambridge University Press.](https://amazon.com/dp/B000SMACX0?tag=otexts-20)
 

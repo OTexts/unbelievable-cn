@@ -1,8 +1,8 @@
 ---
-title: "404 Error: File not found"
+title: "404 错误：找不到文件"
 sidebar: book
 ---
 
-![](figures/oops.png){fig-alt="A yellow diamond-shaped road sign reading \"OOPS!\""}
+![](figures/oops.png){fig-alt="一块黄色菱形路牌，上面写着“OOPS!”"}
 
-Sorry, that page doesn't seem to be here.
+抱歉，该页面似乎不存在。

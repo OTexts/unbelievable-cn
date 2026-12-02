@@ -1,9 +1,9 @@
 ![](figures/DSC02917c.jpg)
 
-# Buy book {-}
+# 购买本书 {-}
 
-If you prefer a print or offline version, you can buy a copy via one of the links below.
+如果你更喜欢印刷版或离线版，可通过下方链接购买。
 
-**[Buy a print copy via Amazon](https://www.amazon.com/dp/1517363195?tag=otexts-20)**
+**[通过亚马逊购买印刷版（英文）](https://www.amazon.com/dp/1517363195?tag=otexts-20)**
 
-**[Buy an e-copy via Google Books](https://books.google.com/books?id=MrqMCgAAQBAJ)**
+**[通过谷歌图书购买电子版（英文）](https://books.google.com/books?id=MrqMCgAAQBAJ)**
