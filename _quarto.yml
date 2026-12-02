@@ -20,6 +20,7 @@ book:
   twitter-card: true
   chapters:
     - index.qmd
+    - preface_translator.qmd
     - preface.qmd
     - part: "**可证伪的信仰**"
       chapters:
