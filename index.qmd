@@ -1,3 +1,7 @@
+---
+toc: false
+---
+
 # 首页 {-}
 
 :::: {.otexts-cover image="figures/unbelievablecover.jpg" alt="Front cover of Unbelievable, by Rob J Hyndman"}
