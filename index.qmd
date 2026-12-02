@@ -11,8 +11,9 @@ toc: false
 
 在将近三十年的时间里，罗布·J.海因德曼（Rob J Hyndman）在基督弟兄会写作、教授圣经。当他觉得证据不足以支撑他对圣经的信仰时，他放弃了基督宗教信仰。
 
-
 在这部回忆录中，他反思了自己是如何受骗，又为何改变了想法，以及信仰和证据如何相互影响。
+
+译者：{{< meta book.translator.name >}}
 
 [开始阅读](preface.qmd){.btn .btn-primary}
 [购买印刷版（英文）](https://www.amazon.com/dp/1517363195?tag=otexts-20){.btn .btn-outline-primary}

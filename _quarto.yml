@@ -12,6 +12,11 @@ book:
   author:
     name: "Rob J Hyndman"
     url: "https://robjhyndman.com"
+    name-zh: "罗布·J.海因德曼"
+  translator:
+    name: "杨杨卓然"
+    name-en: "Yangzhuoran Fin Yang"
+    url: "https://yangzhuoranyang.com"
   site-url: "https://OTexts.com/unbelievable-cn"
   description: "罗布·J.海因德曼的一部个人回忆录。记述了他从一名基督宗教作家和圣经教师到不信者的历程：他如何受骗，又为何改变想法。"
   image: figures/unbelievable.png
