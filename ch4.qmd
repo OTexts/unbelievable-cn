@@ -1,64 +1,66 @@
 ---
-title: What would convince you?
+title: 有什么能说服你？
 ---
 
 ![](figures/bigsplash.jpg)
 
-There is an old joke about a psychiatrist working with a patient who was convinced that he was dead. The psychiatrist says “So you think you’re dead. Do dead people bleed?”, to which the patient replies “No, of course not.” Then the psychiatrist takes a sharp needle and pricks the patient’s finger drawing a drop of blood. The shocked patient says “Well, what do you know. Dead people _do_ bleed!”
+有一个老笑话，讲一个精神科医生和他的病人。这个病人坚信自己已经死了。医生说道：“所以你认为自己已经死了。死人会流血吗？”病人回复道：“不，当然不会。”医生拿了根尖针，刺了一下病人的手指，一滴血冒了出来。病人震惊道：“啊，你猜怎么着，死人还*真会*流血！”
 
-Once someone’s mind is made up, all the evidence is interpreted in the light of the existing belief. Once we interpret everything we see within the constraints of what we already believe, there is no way of falsifying those beliefs. This is an extreme case of confirmation bias.
+一旦一个人认定某事，他就会根据已有的信念来解释一切证据。一旦我们在已有信念的约束下解释所见的一切，就无法证伪那些信念了。这是确认偏误的一个极端例子。
 
-## Confirmation bias
+## 确认偏误
 
-Confirmation bias occurs when we interpret the available evidence in the light of what we already believe. Our interpretations are biased in order to confirm and support our beliefs.
+当我们根据已有的看法来解释现有证据时，就会产生确认偏误。为了证实并支持自己所信之事，我们的解释会带有偏误。
 
-It is a well-studied psychological phenomenon in which people tend to look for evidence that is consistent with their current understanding, rather than assess evidence in a balanced and fair manner. We tend to give greater weight to information supporting our existing beliefs, and we tend to either ignore or dismiss information that is inconsistent with our existing beliefs. We see what we are looking for, we persist with discredited beliefs, and we are very reluctant to overturn any conclusions we have drawn, no matter how flimsy the evidence supporting them.[^1][^2] The more attached we are to those beliefs, the harder it is to assess them objectively. There is a “tight-fisted fear” about letting go of treasured beliefs which we have to consciously overcome if we are to really consider the evidence.
 
-## The last Japanese soldier
+人们倾向于寻找与现有理解一致的证据，而不是以平衡、公正的方式评估证据。这是一个被充分研究过的心理学现象。我们往往更看重支持自己现有信念的信息，而忽视或排斥与现有信念不一致的信息。我们只看得见我们所寻求的，坚持已被否定的信念。无论支持它们的证据是多么不可靠，我们都很不情愿推翻自己已有的结论。[^1][^2]我们越执着于这些信念，就越难客观地评估它们。放下珍视的信念，会让人产生一种“攥紧不放的恐惧”；如果真要认真考虑证据，我们就必须有意识地克服这种恐惧。
 
-During World War II, Hiroo Onoda was a lieutenant in the Japanese army. In 1944, he was sent to the island of Lubang off the coast of the Philippines in order to hamper enemy attacks on the island. Under no circumstances was he to surrender or take his own life. Unfortunately, nobody told him when the war ended.
 
-Eating rice, coconuts and meat from stolen cattle, Hiroo Onoda hid in the jungle for 29 years, carrying out occasional guerrilla activities and waiting for further instructions.
+## 最后一名日本士兵
 
-He avoided search parties sent to find him, believing they were enemy scouts. Leaflets announcing the end of the war were assumed to be propaganda. Newspapers, letters and family pictures dropped from the air were taken to be a trick. Friends and relatives even spoke out over loudspeakers, but Onoda remained suspicious, and did not believe that the war had really ended.
+第二次世界大战期间，小野田宽郎是日本陆军的一名少尉。1944年，他被派往菲律宾沿海的卢邦岛，任务是牵制敌军的进攻。在任何情况下，他都不能投降或自杀。不幸的是，战争结束时，没有人告诉他。
 
-Later he wrote [^3]
+靠大米、椰子和偷来的牛肉为生，小野田宽郎在丛林里躲了29年，偶尔进行游击活动，等待进一步的命令。
 
->“We considered people dressed as islanders to be enemy troops in disguise or enemy spies. The proof that they were was that whenever we fired on one of them, a search party arrived shortly afterward.”
+他躲开了前来寻找他的搜索队，认为他们是敌军的侦察兵。他把宣布战争结束的传单当成敌方宣传，把从空中投下的报纸、信件和家人的照片当作骗局。朋友和亲属甚至用扩音器向他喊话，但是小野田始终心存疑虑，不相信战争真的结束了。
 
-Everything was interpreted within the context of what he already believed.
+他后来写道[^3]
 
-Eventually, his former commanding officer was located, working as a bookseller in southern Japan. He flew to Lubang Island to officially relieve Onoda of duty. On 9 March 1974, Onoda finally surrendered, turning over his sword, rifle, dagger and ammunition.
+>“我们把打扮成岛民的人当作伪装成岛民的敌军，或者敌方间谍。证据就是：每当我们朝他们中的某个人开枪，不久后就会有搜索队赶来。”
 
-He discovered a very different world from the one he believed existed.
+一切都在他已有信念的框架内被解释。
 
-## Beliefs must be falsifiable
+最终，他过去的上级长官被找到了，此人当时正在日本南部做书商。他飞到卢邦岛，正式解除小野田的职责。1974年3月9日，小野田终于投降了，交出了自己的刀、步枪、匕首和弹药。
 
-I can relate to Onoda. For 30 years I believed that the Bible was inspired by God, that God heard my prayers, that Jesus was going to return to the earth, that dead people would be raised to life at his return, that Jesus would set up his kingdom with the capital in Jerusalem, and so on. I interpreted all the evidence within the context of what I already believed.
+他发现了一个与自己所相信的完全不同的世界。
 
-Any evidence that appeared to go against what I believed was dismissed as either: (a) something that could be explained if only we had more information; or (b) a biased presentation by someone determined not to believe. In this way, I could happily continue with my beliefs regardless of any evidence that might appear to contradict them.
+## 所信之事必须可证伪
 
-The problem is that beliefs that cannot be contradicted are no different from delusions. Any belief worth acting on must be _falsifiable_. That is, it must be possible to reject the belief as false if there is sufficient evidence against it.
+我能理解小野田。三十年来，我一直相信圣经是由上帝默示的，相信上帝垂听我的祷告，相信耶稣将会再临人间，相信在他降临时死人会复活，相信耶稣会建立以耶路撒冷为首都的国度，如此等等。我在已有信念的框架内解读了一切证据。
 
-Falsifiability is an important concept in science. Scientific progress occurs when a theory or hypothesis is falsified through new evidence. Then a new theory or hypothesis is postulated that is consistent with all the available evidence including the new observations.
+任何看似与我所信之事相悖的证据，都被这样打发了：要么是只要掌握更多信息就能解释的东西；要么是某个决意不信的人所做的片面陈述。这样一来，我就可以心安理得地继续持有自己的信念，无视任何可能与之矛盾的证据。
 
-If a theory or belief cannot be falsified, there is no point in even examining the evidence for it. This is true in science and in religion.
+问题在于，不能被否认的信仰和妄想没有区别。任何值得为之行动的信仰一定要*可证伪*。也就是说，如果有充分的反面证据，就必须有可能判定该信仰为假。
 
-Some believers take pride in the fact that their faith cannot be shaken. When asked “What would convince you that your belief was mistaken?” they reply: “Nothing. That’s what it means to have faith.” There is no virtue in such dogmatic delusions. They might as well have steadfast faith in the tooth fairy.
+可证伪性是科学中的一个重要概念。当一个理论或者假设被新证据证伪时，科学就进步了。之后，一个新的理论或者假设将被提出，它与所有现有证据（包括新的观测结果）相一致。
 
-## Extraordinary claims require extraordinary evidence[^4]
+如果一个理论或所信之事无法被证伪，那么连考察其证据都没有意义。科学和宗教都是如此。
 
-Of course, confirmation bias works in the other direction as well: unbelievers are more likely to dismiss evidence that supports a religious belief, and they tend to look for evidence against belief.
+一些信徒以自己的信仰不可动摇而自豪。当被问到“什么能让你相信自己的信仰是错的？”他们回答：“什么也不能。有信仰就是这个意思。”这种教条式的妄想毫无美德可言。他们倒不如去对牙仙子保持同样坚定的信仰，反正也没什么区别。
 
-However, the two sides are not symmetric. It is reasonable to be sceptical about all supernatural beliefs unless there is sufficient evidence to support them. In other words, _before_ any evidence is explored, the balance of probabilities must be on the side of unbelief rather than belief. Otherwise, we would need to take seriously _all_ supernatural claims including voodoo dolls, fairies and Jesus appearing in slices of pizza.
+## 非同寻常的主张需要非同寻常的证据[^4]
 
-For unbelievers, this is easier — their confirmation bias means that they are already sceptical. (However, there is still a danger of dogmatic and arrogant scepticism which must also be avoided if we are to treat the evidence reasonably.) For believers, it is extraordinarily difficult to put aside their natural confirmation bias, and try to take a sceptical perspective on what they believe.
+当然，确认偏误也会朝相反方向起作用：不信者更可能不理会支持宗教信仰的证据，也倾向于寻找反对信仰的证据。
 
-I was finally convinced that my religious beliefs were wrong once I was prepared to seriously consider the evidence. I thought about what would convince me that I was wrong, and I discovered that the evidence stacked up against what I had long held to be true. But it took a major shift in the way I viewed the evidence to come to this position. I had to be prepared to allow my beliefs to be falsifiable. I had to be prepared to seriously consider the evidence, and not just explain it away.
+但是，这两方并不对称。除非有充足证据证明，否则对超自然的信仰持怀疑态度——这样才是合理的。换句话说，在考察任何证据*之前*，概率的平衡一定要偏向不信，而不是相信。否则，我们就得认真对待*所有*超自然主张，包括巫毒娃娃、仙女，以及披萨上出现耶稣像。
 
-Onoda was finally convinced that the war was over because the one piece of evidence he was prepared to accept was produced — his commanding officer told him that the war was over.
+对不信者来说，这更容易：他们的确认偏误意味着他们本来就持怀疑态度。（不过，仍然存在教条而傲慢的怀疑态度这一危险；如果我们要合理地对待证据，也必须避免它。）对信徒来说，要搁置天生的确认偏误，试着对自己所信的东西采取怀疑的视角，是极其困难的。
 
-Whatever your beliefs, it is well worth asking “What piece of evidence would convince you to change your mind?”.
+当我愿意认真考虑证据时，我终于确信自己的宗教信仰是错的。我思考过什么能让我相信自己错了，结果发现，大量证据都与我长期所信的东西相悖。但要做到这一点，我必须先大幅改变自己看待证据的方式。我必须愿意让自己的信仰成为可证伪的。我必须愿意认真考虑证据，而不是一味把不利于自己的证据解释掉。
+
+小野田最终确信战争结束了，是因为他唯一愿意接受的那条证据终于出现了：他的上级长官告诉他，战争已经结束。
+
+无论你相信什么，都值得问一问自己：“什么证据能让我改变看法？”
 
 [^1]: R. S. Nickerson (1998) Confirmation bias: A ubiquitous phenomenon in many guises. _Review of General Psychology_ **2**(2), 175-220.
 
@@ -66,4 +68,4 @@ Whatever your beliefs, it is well worth asking “What piece of evidence would c
 
 [^3]: H. Onoda (1974). _No surrender: My thirty-year war_. Translated by C.S. Terry. New York: USA: Kodansha International Ltd, p.94.
 
-[^4]: A statement made famous by the astronomer, Carl Sagan, in his television series _Cosmos_. However, the idea was expressed at least as early as the time of Laplace who wrote "The weight of evidence for an extraordinary claim must be proportioned to its strangeness" (Laplace, 1812) -- or something like that because he wrote in French.
+[^4]: 这句话因天文学家卡尔·萨根（Carl Sagan）的电视系列节目《宇宙》（*Cosmos*）而广为人之。但这个观念至少早在拉普拉斯的时代就已出现。他曾写道：“非同寻常主张的证据，需要有与其离奇程度相匹配的分量。”（Laplace，1812）或类似的话，因为他原文是用法语写的。
