@@ -15,7 +15,7 @@ toc: false
 
 译者：{{< meta book.translator.name >}}
 
-[开始阅读](preface.qmd){.btn .btn-primary}
+[开始阅读](preface_translator.qmd){.btn .btn-primary}
 [购买印刷版（英文）](https://www.amazon.com/dp/1517363195?tag=otexts-20){.btn .btn-outline-primary}
 [购买电子书（英文）](https://books.google.com/books?id=MrqMCgAAQBAJ){.btn .btn-outline-primary}
 [收听 AI 生成的有声读物（英文）](https://otexts.com/unbelievable/unbelievable.mp3){.btn .btn-outline-primary}
